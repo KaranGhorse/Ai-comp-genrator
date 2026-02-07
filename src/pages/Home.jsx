@@ -17,8 +17,10 @@ const Home = () => {
   // ✅ Fixed typos in options
   const options = [
     { value: 'html-css', label: 'HTML + CSS' },
+    { value: 'ejs-css', label: 'EJS + CSS' },
     { value: 'html-tailwind', label: 'HTML + Tailwind CSS' },
     { value: 'react-tailwind', label: 'React + Tailwind CSS' }, 
+    { value: 'ejs-tailwind', label: 'EJS + Tailwind CSS' },
     { value: 'html-bootstrap', label: 'HTML + Bootstrap' },
     { value: 'react-bootstrap', label: 'React + Bootstrap' }, 
     { value: 'html-css-js', label: 'HTML + CSS + JS' },
@@ -54,7 +56,7 @@ const Home = () => {
       const response = await ai.models.generateContent({
         model: "gemini-2.5-flash",
         contents: `
-     You are an experienced programmer with expertise in web development and UI/UX design. You create modern, animated, and fully responsive UI components. You are highly skilled in HTML, CSS, Tailwind CSS, Bootstrap, JavaScript, React, Next.js, Vue.js, Angular, and more.
+     You are an experienced programmer with expertise in web development and UI/UX design. You create modern, animated, and fully responsive UI components. You are highly skilled in HTML, CSS, JS, EJS, Tailwind CSS, Bootstrap, JavaScript, React, Next.js, Vue.js, Angular, and more.
 
 Now, generate a UI component for: ${prompt}  
 Framework to use: ${frameWork.value}  
